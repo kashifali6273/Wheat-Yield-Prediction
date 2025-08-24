@@ -1,4 +1,4 @@
-# 🌾 Wheat Yield Prediction
+#  Wheat Yield Prediction
 
 This project predicts **wheat yield** using machine learning and deep learning models.  
 The goal is to help improve agricultural productivity by leveraging data-driven insights.
