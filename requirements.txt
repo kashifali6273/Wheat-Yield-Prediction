@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras_tuner
+joblib
+ipywidgets
+IPython
+streamlit
+pyngrok
+google
